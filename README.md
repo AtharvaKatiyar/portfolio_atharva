@@ -1,67 +1,69 @@
-# Portfolio Template
+# Live Portfolio
 
-A clean, minimal developer portfolio built with React + Vite. Fully configurable — edit one file and deploy.
+https://portfolio-atharva-hazel.vercel.app/
 
-## Quick start
+# Atharva Katiyar Portfolio
 
-```bash
-npm install
-npm run dev
-```
+Fullstack engineer focused on backend systems and DevOps.
 
-## How to make it yours
+## About Me
 
-**Open `portfolio.config.js`** in the root of the project. It is the only file you need to edit. Everything on the site — your name, bio, projects, tech stack, experience, links — is driven from this single config object.
+I am a Computer Science undergraduate at KIET Group of Institutions building fullstack products end-to-end, including React frontends, Node.js backends, GraphQL/REST APIs, and production-grade DevOps pipelines.
 
-```
-portfolio.config.js   ← edit this
-src/                  ← don't touch unless you want to change layout/design
-index.html            ← update the <title> tag with your name
-```
+My backend work includes scalable API architecture, real-time WebSocket systems, database tooling, and CI/CD automation with Docker and GitHub Actions. I build complete products with both strong backend foundations and usable frontend experiences.
 
-### What's in the config
+- Location: Ghaziabad, Uttar Pradesh
+- GPA: 9.24
+- Certification: AWS Certified Cloud Practitioner
+- Availability: Open to internships and collaborations
 
-| Section | What it controls |
-|---|---|
-| `name` | Your name and nav initials |
-| `hero` | Tagline, subtitle, availability text |
-| `links` | GitHub, LinkedIn, email, phone |
-| `about.bio` | Up to 3 bio paragraphs (supports `{gpa}` placeholder) |
-| `about.stats` | 4 stat boxes on the right side of the about section |
-| `about.focusAreas` | Bullet list of your specialisations |
-| `stack` | Tech icon grid — name, devicon class, category, tooltip description |
-| `projects` | Accordion project list — title, date, short summary, full description, tags, frontend note, live/github URLs |
-| `experience` | Timeline entries — education, achievements, certifications |
-| `contact` | Heading and subtext for the contact section |
-| `footer` | Copyright line and note |
+## Professional Summary
 
-### Adding tech icons
+- Tagline: Fullstack engineer · Backend & DevOps specialist
+- Focus: Frontend, backend, real-time systems, cloud workflows, and CI/CD
+- National Finalist (Top 2%): HCL GUVI India AI Impact Buildathon
 
-Icons use [Devicons](https://devicon.dev). Find the class for any technology there and add it to the `stack` array:
+## Tech Stack
 
-```js
-{ name: 'Rust', icon: 'devicon-rust-plain colored', category: 'Language', description: 'Systems programming.' }
-```
+- Languages: TypeScript, JavaScript, Python, C++
+- Frontend: React, Vite, Tailwind CSS
+- Backend: Node.js, Express, GraphQL, REST APIs, WebSockets
+- Databases: PostgreSQL, Redis, MongoDB, Prisma
+- DevOps/Cloud: Docker, AWS, GitHub Actions, Linux, Git, Postman
 
-### Changing the accent color
+## Selected Projects
 
-Open `src/index.css` and update the two `--accent` variables:
+### Scalable E-Commerce Backend API (May 2026)
+GraphQL + REST backend with JWT auth, layered architecture, and React storefront.
 
-```css
-:root {
-  --accent: #f1202a;  /* light mode */
-}
-html[data-theme='dark'] {
-  --accent: #c0392b;  /* dark mode  */
-}
-```
+### Ushawty — CI/CD Pipeline Platform (April 2026)
+DevOps platform with Docker orchestration, GitHub Actions CI/CD, blue-green deployments, and React dashboard.
 
-## Deploy
+### Backingham — Database Backup CLI (April 2026)
+Node.js CLI for MongoDB, MySQL, and PostgreSQL backup lifecycle with adapter-based architecture.
 
-Works out of the box on Vercel, Netlify, or GitHub Pages.
+### Seeker — Linux Memory Monitoring System (April 2026)
+Real-time Linux memory monitor with spike detection, cooldown alert deduplication, and PyQt6 desktop UI.
 
-```bash
-npm run build   # outputs to /dist
-```
+### Spike — Real-Time Chat Infrastructure (March 2026)
+WebSocket chat backend with JWT auth, room isolation, Prisma/PostgreSQL persistence, and terminal-first client.
 
-For Vercel/Netlify just connect the repo — they auto-detect Vite.
+### TodoListAPI — Authenticated REST API (February 2026)
+User-scoped TypeScript REST API with JWT auth, Prisma ORM, and PostgreSQL.
+
+### ADIEWS — Aadhaar Demographic Intelligence & Early-Warning System (January 2026)
+Four-layer analytics framework over 2.37M+ records with a React dashboard for migration and child-risk insights.
+
+## Education & Certifications
+
+- B.Tech Computer Science, KIET Group of Institutions (2024 — 2028)
+- AWS Certified Cloud Practitioner
+- Oracle Academy: Database Programming with SQL
+
+## Connect With Me
+
+- GitHub: https://github.com/AtharvaKatiyar
+- LinkedIn: https://linkedin.com/in/atharvakatiyar
+- Email: atharvakatiyar12345@gmail.com
+- Phone: +91-9984005564
+- Resume: https://drive.google.com/file/d/1e8lqqvo_T76JAT_tsfAWf8x7MEIH5tXC/view?usp=drive_link

@@ -39,7 +39,7 @@ const config = {
     email:     'atharvakatiyar12345@gmail.com',
     phone:     '+91-9984005564',
     // Link to your resume PDF. Set to null to hide the button.
-    resumeUrl: 'https://drive.google.com/file/d/your-resume-id/view',
+    resumeUrl: 'https://drive.google.com/file/d/1e8lqqvo_T76JAT_tsfAWf8x7MEIH5tXC/view?usp=drive_link',
   },
 
   // ── About section ─────────────────────────────────────────────
